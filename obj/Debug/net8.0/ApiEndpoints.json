@@ -1,0 +1,81 @@
+[
+  {
+    "ContainingType": "RequestsManagement.Controllers.ContactFormController",
+    "Method": "Create",
+    "RelativePath": "api/ContactForm/CreateContact",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "form",
+        "Type": "ContactFormApi.Model.BaseContactForm",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RequestsManagement.Controllers.ContactFormController",
+    "Method": "GetAll",
+    "RelativePath": "api/ContactForm/GetAllContacts",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RequestsManagement.Controllers.ContactFormController",
+    "Method": "Get",
+    "RelativePath": "api/ContactForm/GetContact{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RequestsManagement.Controllers.ContactFormController",
+    "Method": "Delete",
+    "RelativePath": "api/ContactForm/RemoveContact{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RequestsManagement.Controllers.ContactFormController",
+    "Method": "Update",
+    "RelativePath": "api/ContactForm/UpdateContact{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "form",
+        "Type": "ContactFormApi.Model.ContactForm",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

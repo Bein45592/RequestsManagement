@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ZiporaB\\OneDrive - Elad Software Systems\\Desktop\\RequestsManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C822B97A-98E8-4AFA-A4C4-5F1C094B35CB}|RequestsManagement.csproj|c:\\users\\ziporab\\onedrive - elad software systems\\desktop\\requestsmanagement\\services\\contactformservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C822B97A-98E8-4AFA-A4C4-5F1C094B35CB}|RequestsManagement.csproj|solutionrelative:services\\contactformservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C822B97A-98E8-4AFA-A4C4-5F1C094B35CB}|RequestsManagement.csproj|c:\\users\\ziporab\\onedrive - elad software systems\\desktop\\requestsmanagement\\interface\\icontactformservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C822B97A-98E8-4AFA-A4C4-5F1C094B35CB}|RequestsManagement.csproj|solutionrelative:interface\\icontactformservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C822B97A-98E8-4AFA-A4C4-5F1C094B35CB}|RequestsManagement.csproj|c:\\users\\ziporab\\onedrive - elad software systems\\desktop\\requestsmanagement\\model\\contactform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C822B97A-98E8-4AFA-A4C4-5F1C094B35CB}|RequestsManagement.csproj|solutionrelative:model\\contactform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C822B97A-98E8-4AFA-A4C4-5F1C094B35CB}|RequestsManagement.csproj|c:\\users\\ziporab\\onedrive - elad software systems\\desktop\\requestsmanagement\\controllers\\contactformcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C822B97A-98E8-4AFA-A4C4-5F1C094B35CB}|RequestsManagement.csproj|solutionrelative:controllers\\contactformcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C822B97A-98E8-4AFA-A4C4-5F1C094B35CB}|RequestsManagement.csproj|c:\\users\\ziporab\\onedrive - elad software systems\\desktop\\requestsmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C822B97A-98E8-4AFA-A4C4-5F1C094B35CB}|RequestsManagement.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C822B97A-98E8-4AFA-A4C4-5F1C094B35CB}|RequestsManagement.csproj|c:\\users\\ziporab\\onedrive - elad software systems\\desktop\\requestsmanagement\\data\\contact_forms.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C822B97A-98E8-4AFA-A4C4-5F1C094B35CB}|RequestsManagement.csproj|solutionrelative:data\\contact_forms.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C822B97A-98E8-4AFA-A4C4-5F1C094B35CB}|RequestsManagement.csproj|c:\\users\\ziporab\\onedrive - elad software systems\\desktop\\requestsmanagement\\requestsmanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C822B97A-98E8-4AFA-A4C4-5F1C094B35CB}|RequestsManagement.csproj|solutionrelative:requestsmanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C822B97A-98E8-4AFA-A4C4-5F1C094B35CB}|RequestsManagement.csproj|c:\\users\\ziporab\\onedrive - elad software systems\\desktop\\requestsmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C822B97A-98E8-4AFA-A4C4-5F1C094B35CB}|RequestsManagement.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C822B97A-98E8-4AFA-A4C4-5F1C094B35CB}|RequestsManagement.csproj|c:\\users\\ziporab\\onedrive - elad software systems\\desktop\\requestsmanagement\\requestsmanagement.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{C822B97A-98E8-4AFA-A4C4-5F1C094B35CB}|RequestsManagement.csproj|solutionrelative:requestsmanagement.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IContactFormService.cs",
+              "DocumentMoniker": "C:\\Users\\ZiporaB\\OneDrive - Elad Software Systems\\Desktop\\RequestsManagement\\Interface\\IContactFormService.cs",
+              "RelativeDocumentMoniker": "Interface\\IContactFormService.cs",
+              "ToolTip": "C:\\Users\\ZiporaB\\OneDrive - Elad Software Systems\\Desktop\\RequestsManagement\\Interface\\IContactFormService.cs",
+              "RelativeToolTip": "Interface\\IContactFormService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T18:28:29.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ContactForm.cs",
+              "DocumentMoniker": "C:\\Users\\ZiporaB\\OneDrive - Elad Software Systems\\Desktop\\RequestsManagement\\Model\\ContactForm.cs",
+              "RelativeDocumentMoniker": "Model\\ContactForm.cs",
+              "ToolTip": "C:\\Users\\ZiporaB\\OneDrive - Elad Software Systems\\Desktop\\RequestsManagement\\Model\\ContactForm.cs",
+              "RelativeToolTip": "Model\\ContactForm.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T18:26:40.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ContactFormService .cs",
+              "DocumentMoniker": "C:\\Users\\ZiporaB\\OneDrive - Elad Software Systems\\Desktop\\RequestsManagement\\Services\\ContactFormService .cs",
+              "RelativeDocumentMoniker": "Services\\ContactFormService .cs",
+              "ToolTip": "C:\\Users\\ZiporaB\\OneDrive - Elad Software Systems\\Desktop\\RequestsManagement\\Services\\ContactFormService .cs",
+              "RelativeToolTip": "Services\\ContactFormService .cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwD4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T18:31:47.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ContactFormController.cs",
+              "DocumentMoniker": "C:\\Users\\ZiporaB\\OneDrive - Elad Software Systems\\Desktop\\RequestsManagement\\Controllers\\ContactFormController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ContactFormController.cs",
+              "ToolTip": "C:\\Users\\ZiporaB\\OneDrive - Elad Software Systems\\Desktop\\RequestsManagement\\Controllers\\ContactFormController.cs",
+              "RelativeToolTip": "Controllers\\ContactFormController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwB4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T18:41:29.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ZiporaB\\OneDrive - Elad Software Systems\\Desktop\\RequestsManagement\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ZiporaB\\OneDrive - Elad Software Systems\\Desktop\\RequestsManagement\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T19:15:25.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RequestsManagement.csproj",
+              "DocumentMoniker": "C:\\Users\\ZiporaB\\OneDrive - Elad Software Systems\\Desktop\\RequestsManagement\\RequestsManagement.csproj",
+              "RelativeDocumentMoniker": "RequestsManagement.csproj",
+              "ToolTip": "C:\\Users\\ZiporaB\\OneDrive - Elad Software Systems\\Desktop\\RequestsManagement\\RequestsManagement.csproj",
+              "RelativeToolTip": "RequestsManagement.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-24T18:08:12.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ZiporaB\\OneDrive - Elad Software Systems\\Desktop\\RequestsManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\ZiporaB\\OneDrive - Elad Software Systems\\Desktop\\RequestsManagement\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-24T19:15:31.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Contact_forms.json",
+              "DocumentMoniker": "C:\\Users\\ZiporaB\\OneDrive - Elad Software Systems\\Desktop\\RequestsManagement\\Data\\Contact_forms.json",
+              "RelativeDocumentMoniker": "Data\\Contact_forms.json",
+              "ToolTip": "C:\\Users\\ZiporaB\\OneDrive - Elad Software Systems\\Desktop\\RequestsManagement\\Data\\Contact_forms.json",
+              "RelativeToolTip": "Data\\Contact_forms.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-24T18:58:05.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RequestsManagement.http",
+              "DocumentMoniker": "C:\\Users\\ZiporaB\\OneDrive - Elad Software Systems\\Desktop\\RequestsManagement\\RequestsManagement.http",
+              "RelativeDocumentMoniker": "RequestsManagement.http",
+              "ToolTip": "C:\\Users\\ZiporaB\\OneDrive - Elad Software Systems\\Desktop\\RequestsManagement\\RequestsManagement.http",
+              "RelativeToolTip": "RequestsManagement.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-08-24T19:15:21.764Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1216,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

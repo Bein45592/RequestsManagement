@@ -1,0 +1,43 @@
+[
+  {
+    "Id": 1,
+    "Name": "Ahuva",
+    "Phone": "0501234567",
+    "Email": "Ahuva@example.com",
+    "Departments": [
+      "\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD"
+    ],
+    "Message": "\uFFFD\uFFFD\uFFFD\uFFFD \uFFFD\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD"
+  },
+  {
+    "Id": 2,
+    "Name": "David",
+    "Phone": "0527654321",
+    "Email": "david@example.com",
+    "Departments": [
+      "\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD",
+      "\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD"
+    ],
+    "Message": "\uFFFD\uFFFD\uFFFD\uFFFD \uFFFD\uFFFD \uFFFD\uFFFD\uFFFD\uFFFD"
+  },
+  {
+    "Id": 3,
+    "Name": "string",
+    "Phone": "string",
+    "Email": "string",
+    "Departments": [
+      "string"
+    ],
+    "Message": "string"
+  },
+  {
+    "Id": 4,
+    "Name": "Ahuva",
+    "Phone": "string",
+    "Email": "string",
+    "Departments": [
+      "string"
+    ],
+    "Message": "string"
+  }
+]
